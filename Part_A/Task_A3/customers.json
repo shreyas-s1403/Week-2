@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Arun",
+    "city": "Chennai",
+    "spend": 1200
+  },
+  {
+    "name": "Priya",
+    "city": "Bengaluru",
+    "spend": 800
+  },
+  {
+    "name": "Kiran",
+    "city": "Chennai",
+    "spend": 450
+  },
+  {
+    "name": "Meena",
+    "city": "Hyderabad",
+    "spend": 900
+  },
+  {
+    "name": "Rahul",
+    "city": "Bengaluru",
+    "spend": 300
+  }
+]
